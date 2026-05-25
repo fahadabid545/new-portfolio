@@ -5,7 +5,7 @@
   Personal portfolio built with React and Vite, featuring a dual-persona experience — visitors choose between the
   **Engineer** profile (production AI/ML systems) and the **Researcher** profile (MS thesis and NLP research).
 
-  Live: [fahad-portfolio.vercel.app](https://fahad-portfolio.vercel.app)
+  Live: [neat-portfolio.vercel.app](https://neat-portfolio.vercel.app)
 
   ## Profiles
 
